@@ -1,24 +1,27 @@
-import { ButtonGroup, IconButton } from '@chakra-ui/react';
 import * as React from 'react';
 import { FaGithub, FaTwitter } from 'react-icons/fa';
+import { HStack, styled } from 'styled-system/jsx';
+import { button } from 'styled-system/recipes';
 
 export const SocialMediaLinks = () => (
-  <ButtonGroup variant="link" color="gray.600">
-    <IconButton
-      variant="link"
-      colorScheme="brand"
-      as="a"
+  <HStack gap="2">
+    <styled.a
+      className={button({ variant: 'plain' })}
+      colorPalette="brand"
+      px="0"
       href="https://github.com/isBatak"
       aria-label="GitHub"
-      icon={<FaGithub fontSize="20px" />}
-    />
-    <IconButton
-      variant="link"
-      colorScheme="brand"
-      as="a"
+    >
+      <FaGithub fontSize="20px" />
+    </styled.a>
+    <styled.a
+      className={button({ variant: 'plain' })}
+      colorPalette="brand"
+      px="0"
       href="https://twitter.com/_isBatak"
       aria-label="Twitter"
-      icon={<FaTwitter fontSize="20px" />}
-    />
-  </ButtonGroup>
+    >
+      <FaTwitter fontSize="20px" />
+    </styled.a>
+  </HStack>
 );

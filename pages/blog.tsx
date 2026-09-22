@@ -1,9 +1,8 @@
 import { NextSeo } from 'next-seo';
-import { Container, StackDivider, VStack } from '@chakra-ui/react';
+import { Container, VStack } from 'styled-system/jsx';
 
 import { getAllPosts } from 'lib/api';
 import Post from 'types/post';
-import { Chakra } from 'lib/Chakra';
 import { Layout } from 'components/shared/layouts/MainLayout/MainLayout';
 import { NextPage } from 'next';
 import PostPreview from 'components/post-preview';
@@ -14,27 +13,31 @@ type BlogPageProps = {
 
 const BlogPage: NextPage<BlogPageProps> = ({ allPosts }) => {
   return (
-    <Chakra>
-      <Layout>
-        <NextSeo title="Personal Blog" />
-        <Container maxW="2xl" py="5">
-          {allPosts.length > 0 && (
-            <VStack as="section" align="stretch" spacing={8} py={5} divider={<StackDivider borderColor="gray.200" />}>
-              {allPosts.map((post) => (
-                <PostPreview
-                  key={post.slug}
-                  title={post.title}
-                  date={post.date}
-                  author={post.author}
-                  slug={post.slug}
-                  excerpt={post.excerpt}
-                />
-              ))}
-            </VStack>
-          )}
-        </Container>
-      </Layout>
-    </Chakra>
+    <Layout>
+      <NextSeo title="Personal Blog" />
+      <Container maxW="2xl" py="5">
+        {allPosts.length > 0 && (
+          <VStack
+            as="section"
+            alignItems="stretch"
+            gap="8"
+            py="5"
+            css={{ '& > * + *': { pt: '8', borderTopWidth: '1px', borderColor: 'gray.200' } }}
+          >
+            {allPosts.map((post) => (
+              <PostPreview
+                key={post.slug}
+                title={post.title}
+                date={post.date}
+                author={post.author}
+                slug={post.slug}
+                excerpt={post.excerpt}
+              />
+            ))}
+          </VStack>
+        )}
+      </Container>
+    </Layout>
   );
 };
 

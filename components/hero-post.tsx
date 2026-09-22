@@ -1,7 +1,7 @@
-import { Box, Button, chakra, useColorModeValue } from '@chakra-ui/react';
+import { Box, styled } from 'styled-system/jsx';
 
+import { LinkButton } from 'components/ui/button';
 import DateFormater from './date-formater';
-import Link from 'next/link';
 import Author from '../types/author';
 
 type Props = {
@@ -15,31 +15,31 @@ type Props = {
 
 const HeroPost = ({ title, coverImage, date, slug, excerpt }: Props) => {
   return (
-    <Box p={6} mx="auto" rounded="lg" shadow="md" bg={useColorModeValue('white', 'gray.800')} maxW="2xl">
-      <chakra.h2
-        mb={4}
+    <Box p="6" mx="auto" rounded="lg" shadow="md" bg={{ base: 'white', _dark: 'gray.800' }} maxW="2xl">
+      <styled.h2
+        mb="4"
         fontSize={{ base: '2xl', md: '4xl' }}
         fontWeight="extrabold"
         letterSpacing="tight"
         textAlign={{ base: 'center', md: 'left' }}
-        color={useColorModeValue('gray.900', 'gray.400')}
+        color={{ base: 'gray.900', _dark: 'gray.400' }}
         lineHeight={{ md: 'shorter' }}
         textShadow="2px 0 currentcolor"
       >
         {title}
-      </chakra.h2>
+      </styled.h2>
       <DateFormater dateString={date} />
-      <chakra.p
-        mb={5}
+      <styled.p
+        mb="5"
         textAlign={{ base: 'center', sm: 'left' }}
-        color={useColorModeValue('gray.600', 'gray.400')}
+        color={{ base: 'gray.600', _dark: 'gray.400' }}
         fontSize={{ md: 'lg' }}
       >
         {excerpt}
-      </chakra.p>
-      <Button as={Link} href={`/posts/${slug}`} w={{ base: 'full', sm: 'auto' }} size="lg">
+      </styled.p>
+      <LinkButton href={`/posts/${slug}`} variant="subtle" size="lg" w={{ base: 'full', sm: 'auto' }}>
         Read More
-      </Button>
+      </LinkButton>
     </Box>
   );
 };

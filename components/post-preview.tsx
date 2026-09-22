@@ -1,18 +1,11 @@
 import DateFormater from './date-formater';
 import NextLink from 'next/link';
 import Author from '../types/author';
-import {
-  Avatar,
-  Box,
-  Button,
-  chakra,
-  Flex,
-  Link,
-  useColorModeValue,
-  Text,
-  LinkBox,
-  LinkOverlay,
-} from '@chakra-ui/react';
+import { Box, Flex, styled } from 'styled-system/jsx';
+import { linkOverlay } from 'styled-system/patterns';
+
+import { AuthorAvatar } from 'components/author-avatar';
+import { LinkButton } from 'components/ui/button';
 
 type Props = {
   title: string;
@@ -22,56 +15,58 @@ type Props = {
   slug: string;
 };
 
-const PostPreview = ({ title, date, excerpt, author, slug, ...rest }: Props) => {
+const PostPreview = ({ title, date, excerpt, author, slug }: Props) => {
   return (
-    <LinkBox {...rest}>
+    <Box position="relative">
       <Box>
-        <LinkOverlay
-          as={NextLink}
+        <NextLink
           href={`/posts/${slug}`}
-          display="block"
-          color={useColorModeValue('gray.800', 'white')}
-          fontWeight="bold"
-          fontSize="2xl"
-          _hover={{ color: 'gray.600', textDecor: 'underline' }}
+          className={linkOverlay({
+            display: 'block',
+            color: { base: 'gray.800', _dark: 'white' },
+            fontWeight: 'bold',
+            fontSize: '2xl',
+            _hover: { color: 'gray.600', textDecoration: 'underline' },
+          })}
         >
           {title}
-        </LinkOverlay>
+        </NextLink>
 
-        <chakra.p mt={2} fontSize="sm" color={useColorModeValue('gray.600', 'gray.400')}>
+        <styled.p mt="2" fontSize="sm" color={{ base: 'gray.600', _dark: 'gray.400' }}>
           {excerpt}
-        </chakra.p>
+        </styled.p>
       </Box>
 
-      <Flex mt={4} justify="space-between" gap={4} direction={{ base: 'column', sm: 'row' }}>
+      <Flex mt="4" justify="space-between" gap="4" direction={{ base: 'column', sm: 'row' }}>
         <Flex alignItems="center">
           <Flex alignItems="center">
-            <Avatar size="xs" name={author.name} src={author.picture} />
+            <AuthorAvatar name={author.name} src={author.picture} />
 
-            <Text mx={2} fontWeight="bold" color={useColorModeValue('gray.700', 'gray.200')}>
+            <styled.p mx="2" fontWeight="bold" color={{ base: 'gray.700', _dark: 'gray.200' }}>
               {author.name}
-            </Text>
+            </styled.p>
           </Flex>
-          <chakra.span mx={1} fontSize="sm" color={useColorModeValue('gray.600', 'gray.300')}>
+          <styled.span mx="1" fontSize="sm" color={{ base: 'gray.600', _dark: 'gray.300' }}>
             <DateFormater dateString={date} />
-          </chakra.span>
+          </styled.span>
         </Flex>
 
-        <Button
-          as={NextLink}
+        <LinkButton
           href={`/posts/${slug}`}
-          variant={'solid'}
+          variant="solid"
           size={{ base: 'md', sm: 'sm' }}
-          colorScheme="brand"
+          colorPalette="brand"
           w={{ base: 'full', sm: 'auto' }}
+          position="relative"
+          zIndex="1"
         >
           Read More
-          <Text as="span" ml="1" display={{ base: 'none', sm: 'unset' }}>
+          <styled.span ml="1" display={{ base: 'none', sm: 'unset' }}>
             &gt;
-          </Text>
-        </Button>
+          </styled.span>
+        </LinkButton>
       </Flex>
-    </LinkBox>
+    </Box>
   );
 };
 

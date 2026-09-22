@@ -1,20 +1,18 @@
-import { Container } from '@chakra-ui/react';
 import { Career } from 'components/features/about/career/Career';
 import { Education } from 'components/features/about/education/Education';
 import { Layout } from 'components/shared/layouts/MainLayout/MainLayout';
-import { Chakra } from 'lib/Chakra';
 import { NextPage } from 'next';
+import { css } from 'styled-system/css';
+import { Container } from 'styled-system/jsx';
 
 const AboutPage: NextPage = () => {
   return (
-    <Chakra>
-      <Layout>
-        <Container maxW="3xl" py={{ base: 3, md: 10 }}>
-          <Career />
-          <Education mt={10} />
-        </Container>
-      </Layout>
-    </Chakra>
+    <Layout>
+      <Container maxW="3xl" py={{ base: '3', md: '10' }}>
+        <Career />
+        <Education className={css({ mt: '10' })} />
+      </Container>
+    </Layout>
   );
 };
 

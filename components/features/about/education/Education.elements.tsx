@@ -1,5 +1,7 @@
-import { Box, Flex, Heading, Text } from '@chakra-ui/react';
-import { FC, ReactNode } from 'react';
+import { FC } from 'react';
+import { Box, Flex, styled } from 'styled-system/jsx';
+
+import { Heading } from 'components/ui/heading';
 
 export interface IEducationCard {
   name?: string;
@@ -8,15 +10,15 @@ export interface IEducationCard {
 }
 
 export const EducationCard: FC<IEducationCard> = ({ period, name, title }) => (
-  <Flex gap={3} align="flex-start">
-    <Text whiteSpace="nowrap" borderBottom="2px solid" borderColor="brand.400">
+  <Flex gap="3" align="flex-start">
+    <styled.p whiteSpace="nowrap" borderBottom="2px solid" borderColor="brand.400">
       {period}
-    </Text>
+    </styled.p>
     <Box>
       <Heading as="h3" size="md">
         {name}{' '}
       </Heading>{' '}
-      <Text>{title}</Text>
+      <styled.p>{title}</styled.p>
     </Box>
   </Flex>
 );

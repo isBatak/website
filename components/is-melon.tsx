@@ -1,11 +1,11 @@
-import { Box, ChakraComponent } from '@chakra-ui/react';
 import { FC } from 'react';
+import { Box, HTMLStyledProps } from 'styled-system/jsx';
 
-export const IsMelon: FC<ChakraComponent<'div'>> = (props) => {
+export const IsMelon: FC<HTMLStyledProps<'div'>> = (props) => {
   return (
-    <Box w={400} h={400} position="relative" _hover={{ cursor: 'pointer' }} {...props}>
+    <Box w="400px" h="400px" position="relative" _hover={{ cursor: 'pointer' }} {...props}>
       <Box
-        sx={{
+        css={{
           width: '100%',
           height: '50%',
           backgroundColor: 'red',
@@ -17,13 +17,11 @@ export const IsMelon: FC<ChakraComponent<'div'>> = (props) => {
           borderBottomRightRadius: '100% 200%',
           borderTop: '0',
 
-          WebkitBoxSizing: 'border-box',
-          MozBoxSizing: 'border-box',
           boxSizing: 'border-box',
         }}
       />
       <Box
-        sx={{
+        css={{
           width: '5%',
           height: '10%',
           backgroundColor: 'black',
@@ -31,7 +29,7 @@ export const IsMelon: FC<ChakraComponent<'div'>> = (props) => {
           position: 'absolute',
           top: '40%',
           left: '48%',
-          ':before': {
+          _before: {
             width: '100%',
             height: '100%',
             content: '""',
@@ -43,7 +41,7 @@ export const IsMelon: FC<ChakraComponent<'div'>> = (props) => {
             transform: 'rotate(45deg)',
           },
 
-          ':after ': {
+          _after: {
             width: '100%',
             height: '100%',
             content: '""',

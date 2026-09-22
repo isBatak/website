@@ -12,15 +12,10 @@
     "typecheck": "tsc",
     "storybook": "start-storybook -p 6006 -s ./public",
     "build-storybook": "build-storybook -s ./public",
-    "gen:theme-typings": "chakra-cli tokens ./styles/themes/batak/index.tsx",
-    "postinstall": "npm run gen:theme-typings"
+    "prepare": "panda codegen"
   },
   "dependencies": {
-    "@chakra-ui/react": "^2.1.2",
-    "@chakra-ui/styled-system": "^2.1.1",
-    "@chakra-ui/theme-tools": "^2.0.1",
-    "@emotion/react": "^11.9.0",
-    "@emotion/styled": "^11.8.1",
+    "@ark-ui/react": "^5.39.2",
     "@next/bundle-analyzer": "^16.3.4",
     "@next/third-parties": "^16.3.4",
     "@react-three/drei": "^9.11.3",
@@ -32,6 +27,7 @@
     "lamina": "^1.1.20",
     "next": "^16.3.4",
     "next-seo": "^4",
+    "next-themes": "^0.4.6",
     "ogl": "^0.0.97",
     "prismjs": "^1.29.0",
     "raw-loader": "^4.0.2",
@@ -44,7 +40,10 @@
     "three": "^0.141.0"
   },
   "devDependencies": {
-    "@chakra-ui/cli": "^2.0.0",
+    "@chakra-ui/panda-preset": "^3.37.0",
+    "@pandacss/dev": "2.0.0-beta.18",
+    "@pandacss/preset-base": "2.0.0-beta.18",
+    "@pandacss/webpack": "2.0.0-beta.18",
     "@storybook/addon-a11y": "^6.5.6",
     "@storybook/addon-actions": "^6.5.6",
     "@storybook/addon-essentials": "^6.5.6",

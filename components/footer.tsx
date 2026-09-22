@@ -1,4 +1,5 @@
-import { Box, Container, Flex, Icon, Text, useColorModeValue } from '@chakra-ui/react';
+import { Box, Container, Flex, styled } from 'styled-system/jsx';
+import { css } from 'styled-system/css';
 import { SocialMediaLinks } from './social-media-links';
 import { IoHeart } from 'react-icons/io5';
 
@@ -8,13 +9,22 @@ const Footer = () => {
       <Container>
         <Flex justifyContent="space-between" alignItems="center">
           <Box>
-            <Text color={useColorModeValue('gray.500', 'gray.200')} fontSize="sm">
+            <styled.p color={{ base: 'gray.500', _dark: 'gray.200' }} fontSize="sm">
               by{' '}
-              <Text as="span" layerStyle="gradientText" fontSize="md" fontWeight="bold">
+              <styled.span layerStyle="gradientText" fontSize="md" fontWeight="bold">
                 Ivica Batinić
-              </Text>{' '}
-              with <Icon as={IoHeart} color="brand.400" />
-            </Text>
+              </styled.span>{' '}
+              with{' '}
+              <IoHeart
+                className={css({
+                  display: 'inline-block',
+                  w: '1em',
+                  h: '1em',
+                  verticalAlign: 'middle',
+                  color: 'brand.400',
+                })}
+              />
+            </styled.p>
           </Box>
           <Box>
             <SocialMediaLinks />

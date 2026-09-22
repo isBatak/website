@@ -1,4 +1,4 @@
-import { Container } from '@chakra-ui/react';
+import { Container } from 'styled-system/jsx';
 
 const PreviewAlert = () => {
   return (

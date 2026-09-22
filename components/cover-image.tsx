@@ -1,5 +1,5 @@
-import { Box, Image, useColorModeValue } from '@chakra-ui/react';
 import Link from 'next/link';
+import { styled } from 'styled-system/jsx';
 
 type Props = {
   title: string;
@@ -9,7 +9,7 @@ type Props = {
 
 const CoverImage = ({ title, src, slug, ...rest }: Props) => {
   const image = (
-    <Image src={src} alt={`Cover Image for ${title}`} bg={useColorModeValue('gray.200', 'gray.700')} {...rest} />
+    <styled.img src={src} alt={`Cover Image for ${title}`} bg={{ base: 'gray.200', _dark: 'gray.700' }} {...rest} />
   );
 
   return slug ? (

@@ -1,4 +1,4 @@
-import { Box, Flex } from '@chakra-ui/react';
+import { Box, Flex } from 'styled-system/jsx';
 
 import PreviewAlert from 'components/preview-alert';
 import Footer from 'components/footer';
@@ -13,7 +13,7 @@ type Props = {
 
 export const Layout = ({ preview, children, background }: Props) => {
   return (
-    <Flex minH="fill-available" direction="column" className="layout">
+    <Flex minH="100%" direction="column" className="layout">
       <Meta />
       {background}
       <Navigation />
