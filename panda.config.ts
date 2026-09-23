@@ -8,7 +8,7 @@ export default defineConfig({
   presets: ['@pandacss/preset-base', '@chakra-ui/panda-preset'],
   preflight: true,
   jsxFramework: 'react',
-  include: ['./pages/**/*.{ts,tsx}', './components/**/*.{ts,tsx,jsx}', './lib/**/*.{ts,tsx}'],
+  include: ['./app/**/*.{ts,tsx}', './components/**/*.{ts,tsx,jsx}', './lib/**/*.{ts,tsx}'],
   exclude: [],
   dependencies: ['./styles/theme/**/*.ts'],
   outdir: 'styled-system',

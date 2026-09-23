@@ -1,3 +1,6 @@
+'use client';
+
+// client component because server components can't dot into `Avatar.*` from a client module
 import { Avatar } from 'components/ui/avatar';
 
 const getInitials = (name: string) => {

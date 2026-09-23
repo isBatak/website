@@ -1,3 +1,5 @@
+'use client';
+
 import { useTheme } from 'next-themes';
 import NextLink from 'next/link';
 import { IoMoon, IoSunny, IoClose, IoMenu } from 'react-icons/io5';

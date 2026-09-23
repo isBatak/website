@@ -19,9 +19,6 @@ export const globalCss = defineGlobalStyles({
     borderColor: 'border',
     wordWrap: 'break-word',
   },
-  '#__next': {
-    h: '100%',
-  },
   '.markdown': {
     '& p, & ul, & ol, & blockquote': {
       my: '6',

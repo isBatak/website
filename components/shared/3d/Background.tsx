@@ -1,14 +1,19 @@
+'use client';
+
 import * as THREE from 'three';
 import { FC, Suspense } from 'react';
 import { Canvas, useFrame } from '@react-three/fiber';
 import { LayerMaterial, Depth, Noise } from 'lamina';
-import { Vector3 } from 'three';
 import { Drumsticks } from './Drumsticks';
 
-const Rig: FC<{ v?: Vector3 }> = ({ v = new THREE.Vector3() }) => {
-  return useFrame((state) => {
-    state.camera.position.lerp(v.set(state.mouse.x / 2, state.mouse.y / 2, 10), 0.05);
+const cameraTarget = new THREE.Vector3();
+
+const Rig: FC = () => {
+  useFrame((state) => {
+    state.camera.position.lerp(cameraTarget.set(state.pointer.x / 2, state.pointer.y / 2, 10), 0.05);
   });
+
+  return null;
 };
 
 const Bg: FC = () => {
