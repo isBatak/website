@@ -102,7 +102,7 @@ My experiments finally have a proper home: [labs.isbatak.dev](https://labs.isbat
 
 ## Meeting people
 
-In Amsterdam I went to a React conference and met people whose work I've followed online: [TkDodo](https://x.com/TkDodo), [Tim Neutkens](https://x.com/timneutkens), [Mark Erikson](https://x.com/acemarke), [Wes Bos](https://x.com/wesbos) and [Scott Tolinski](https://x.com/stolinski). I also got to talk with the MUI / Base UI team, who work on many of the same problems we do in Zag and Ark.
+In Amsterdam I went to a React conference with my work buddies and met people whose work I've followed online: [TkDodo](https://x.com/TkDodo), [Tim Neutkens](https://x.com/timneutkens), [Mark Erikson](https://x.com/acemarke), [Wes Bos](https://x.com/wesbos) and [Scott Tolinski](https://x.com/stolinski). I also got to talk with the MUI / Base UI team, who work on many of the same problems we do in Zag and Ark.
 
 <photo-cards>
 <img src="/assets/blog/2026-in-review/amsterdam-tkdodo.webp" alt="With TkDodo at the conference in Amsterdam">
