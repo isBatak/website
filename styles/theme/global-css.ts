@@ -109,6 +109,23 @@ export const globalCss = defineGlobalStyles({
         gridColumn: { base: '1 / -1', sm: 'auto' },
       },
     },
+    // one 9:16 photo with three 4:3 photos stacked next to it
+    '& .photo-gallery-tall': {
+      display: 'grid',
+      gridTemplateColumns: '5fr 4fr',
+      gap: '2',
+      my: '8',
+      '& img': {
+        w: '100%',
+        h: 'auto',
+        borderRadius: 'lg',
+      },
+      '& img:first-child': {
+        gridRow: 'span 3',
+        h: '100%',
+        objectFit: 'cover',
+      },
+    },
     '& a': {
       textDecoration: 'underline',
       color: 'brand.400',

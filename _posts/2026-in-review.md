@@ -54,12 +54,12 @@ Here's a demo of the agent tools in action. I ask the agent to fulfil an order a
 
 At TradeLocker I own the design system, and this year I started working on evals for it.
 
-## isbatak.dev
+## labs.isbatak.dev
 
-My experiments finally have a proper home: [isbatak.dev](https://isbatak.dev). Two things there I'm happy to show:
+My experiments finally have a proper home: [labs.isbatak.dev](https://labs.isbatak.dev). Two things there I'm happy to show:
 
 - **Ark Kit** is a new take on the Ark UI API, built around `createParts` and published as [`@isbatak/ark-kit`](https://www.npmjs.com/package/@isbatak/ark-kit). The main idea is letting you compose your own custom elements from small, low-level pieces.
-- **[Caliper](https://isbatak.dev/tools/caliper)** is a library I made to help me build examples and animated videos. It draws dimension lines, hatching and outlines over a live component.
+- **[Caliper](https://labs.isbatak.dev/tools/caliper)** is a library I made to help me build examples and animated videos. It draws dimension lines, hatching and outlines over a live component.
 
 <video controls muted playsinline preload="none" width="1480" height="832" style="width: 100%; height: auto" poster="/assets/blog/2026-in-review/caliper-demo-poster.jpg" src="/assets/blog/2026-in-review/caliper-demo.mp4" aria-label="Demo: Caliper measures the padding of a button with an icon, comparing equal and optical spacing"></video>
 
@@ -91,6 +91,30 @@ I also worked remotely from abroad for the first time, from Barreiro, just acros
 <img src="/assets/blog/2026-in-review/lisbon-1.jpg" alt="Selfie by the yellow Lisboa sign in Lisbon" width="1600" height="1200" loading="lazy">
 <img src="/assets/blog/2026-in-review/lisbon-2.jpg" alt="Yellow tram 28 in front of Lisbon Cathedral" width="1200" height="1600" loading="lazy">
 <img src="/assets/blog/2026-in-review/lisbon-3.jpg" alt="Ink drawing of me working on a laptop" width="1200" height="1600" loading="lazy">
+</div>
+
+## Concerts
+
+It was a good year for live music too.
+
+**Linkin Park, Hamburg, 3 June.** They played the Volksparkstadion. The day before, we were riding scooters around the city and found their logo painted on the pavement.
+
+<photo-cards>
+<img src="/assets/blog/2026-in-review/Hamburg-linkin-park-1.jpg" alt="Posing with scooters next to a pink Linkin Park logo on a Hamburg pavement">
+<img src="/assets/blog/2026-in-review/Hamburg-linkin-park-2.jpg" alt="With friends at the Linkin Park concert in Hamburg">
+</photo-cards>
+
+**INmusic, Zagreb, 23 June.** The second day of the festival, at Jarun lake.
+
+![Selfie by the big INmusic letters in Zagreb](/assets/blog/2026-in-review/Zagreb-Inmusic.jpg)
+
+**System of a Down, Milan, 6 July.** They played I-Days. We got there early with VIP passes, had burgers in front of the stage, and stayed for the show.
+
+<div class="photo-gallery-tall">
+<img src="/assets/blog/2026-in-review/Milano-system-of-a-down-4.jpg" alt="System of a Down on stage in Milan in front of bright orange and blue screens" width="1080" height="1920" loading="lazy">
+<img src="/assets/blog/2026-in-review/Milano-system-of-a-down-1.jpg" alt="Showing our System of a Down VIP passes" width="1600" height="1200" loading="lazy">
+<img src="/assets/blog/2026-in-review/Milano-system-of-a-down-2.jpg" alt="Eating burgers in front of the stage" width="1600" height="1200" loading="lazy">
+<img src="/assets/blog/2026-in-review/Milano-system-of-a-down-3.jpg" alt="Selfie in the crowd during the show" width="1600" height="1200" loading="lazy">
 </div>
 
 ## What's next
