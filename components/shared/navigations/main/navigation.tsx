@@ -18,6 +18,10 @@ interface NavItem {
 
 const NAV_ITEMS: Array<NavItem> = [
   {
+    label: 'Labs',
+    href: 'https://labs.isbatak.dev/',
+  },
+  {
     label: 'About',
     href: '/about',
   },
@@ -49,11 +53,21 @@ const DesktopNav = () => {
   );
 };
 
-const MobileNav = () => {
+const MobileNav = ({ onNavigate }: { onNavigate: () => void }) => {
   return (
-    <VStack bg={{ base: 'white', _dark: 'gray.800' }} p="4" display={{ md: 'none' }}>
+    <VStack as="nav" bg={{ base: 'white', _dark: 'gray.900' }} p="2" gap="1" display={{ base: 'flex', md: 'none' }}>
       {NAV_ITEMS.map((navItem) => (
-        <LinkButton key={navItem.label} href={navItem.href ?? '#'} variant="subtle" w="full">
+        <LinkButton
+          key={navItem.label}
+          href={navItem.href ?? '#'}
+          onClick={onNavigate}
+          variant="ghost"
+          size="lg"
+          w="full"
+          px="4"
+          justifyContent="flex-start"
+          fontWeight="bold"
+        >
           {navItem.label}
         </LinkButton>
       ))}
@@ -93,18 +107,7 @@ export const Navigation = () => {
       <Collapsible.RootProvider value={collapsible}>
         <Container py="0" px="0" flex="0">
           <Flex minH="60px" py="2" px="4" align="center">
-            <Flex flex={{ base: '1', md: 'auto' }} ml="-2" display={{ base: 'flex', md: 'none' }}>
-              <Collapsible.Trigger asChild>
-                <IconButton variant="ghost" aria-label="Toggle Navigation">
-                  {collapsible.open ? (
-                    <IoClose className={css({ w: '3', h: '3' })} />
-                  ) : (
-                    <IoMenu className={css({ w: '5', h: '5' })} />
-                  )}
-                </IconButton>
-              </Collapsible.Trigger>
-            </Flex>
-            <Flex flex="1" justify={{ base: 'center', md: 'start' }}>
+            <Flex flex="1" justify="start">
               <styled.a
                 as={NextLink}
                 href="/"
@@ -117,16 +120,30 @@ export const Navigation = () => {
               </styled.a>
             </Flex>
 
-            <HStack flex={{ base: '1', md: '0' }} justify="flex-end" alignItems="center" gap="6">
+            <HStack justify="flex-end" alignItems="center" gap={{ base: '1', md: '6' }}>
               <Flex display={{ base: 'none', md: 'flex' }} ml="10">
                 <DesktopNav />
               </Flex>
               <ModeToggle />
+              <Collapsible.Trigger asChild>
+                <IconButton
+                  variant="ghost"
+                  aria-label="Toggle Navigation"
+                  mr="-2"
+                  display={{ base: 'inline-flex', md: 'none' }}
+                >
+                  {collapsible.open ? (
+                    <IoClose className={css({ w: '5', h: '5' })} />
+                  ) : (
+                    <IoMenu className={css({ w: '5', h: '5' })} />
+                  )}
+                </IconButton>
+              </Collapsible.Trigger>
             </HStack>
           </Flex>
 
           <Collapsible.Content>
-            <MobileNav />
+            <MobileNav onNavigate={() => collapsible.setOpen(false)} />
           </Collapsible.Content>
         </Container>
       </Collapsible.RootProvider>
