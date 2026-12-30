@@ -76,7 +76,7 @@ My experiments finally have a proper home: [labs.isbatak.dev](https://labs.isbat
 
 - **[Caliper](https://labs.isbatak.dev/tools/caliper)** is a library I made to help me build examples and animated videos. It draws dimension lines, hatching and outlines over a live component.
 
-<video controls muted playsinline preload="none" width="1480" height="832" style="width: 100%; height: auto" poster="/assets/blog/2026-in-review/caliper-demo-poster.webp" src="/assets/blog/2026-in-review/caliper-demo.mp4" aria-label="Demo: Caliper measures the padding of a button with an icon, comparing equal and optical spacing"></video>
+<video controls muted playsinline preload="none" width="1920" height="1080" style="width: 100%; height: auto" poster="/assets/blog/2026-in-review/caliper-demo-poster.webp" src="/assets/blog/2026-in-review/caliper-demo.mp4" aria-label="Demo: Caliper measures the spacing around icons in buttons and keyboard shortcuts, comparing equal and optical alignment"></video>
 
 - **[Sourcery](https://labs.isbatak.dev/tools/sourcery)** is a dev tool I built for when AI writes a pile of React code and I don't know where the source is. Hold a hotkey, click anything on the page, and the line of JSX that rendered it opens in your editor. I also [wrote about it on LinkedIn](https://www.linkedin.com/posts/ivicabatinic_i-built-myself-a-tool-that-helps-me-when-activity-7518392073134391296-r9Vr).
 
