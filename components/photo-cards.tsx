@@ -34,7 +34,7 @@ const card = css({
   transition: 'rotate 0.35s cubic-bezier(0.34, 1.56, 0.64, 1), scale 0.35s cubic-bezier(0.34, 1.56, 0.64, 1)',
   '&:nth-child(even)': { alignSelf: { base: 'flex-end', sm: 'flex-start' } },
   '&:not(:first-child)': { ml: { base: '0', sm: '-14%' }, mt: { base: '-8%', sm: '12%' } },
-  '&[aria-pressed=true]': { zIndex: '1' },
+  '&[data-lightbox]': { zIndex: '1', cursor: 'zoom-in' },
   '@media (hover: hover)': {
     '&:hover': { rotate: '0deg', scale: '1.04' },
   },
@@ -55,20 +55,21 @@ const image = css({
   borderRadius: 'inherit',
 });
 
-/** Two photos dropped on the page like cards. Click one to bring it to the front, or to send it back. */
+/** Two photos dropped on the page like cards. Click the back one to bring it forward, the front one to open it in the lightbox. */
 export const PhotoCards = ({ photos }: Props) => {
   const [front, setFront] = useState(photos.length - 1);
 
   return (
-    <div className={stack}>
+    <div className={stack} data-photo-group>
       {photos.map((photo, index) => (
         <button
           key={photo.src}
           type="button"
           className={card}
           style={{ '--tilt': tilts[index % tilts.length] } as React.CSSProperties}
-          aria-pressed={front === index}
-          onClick={() => setFront(front === index ? (index + 1) % photos.length : index)}
+          data-lightbox={front === index ? '' : undefined}
+          aria-haspopup={front === index ? 'dialog' : undefined}
+          onClick={() => setFront(index)}
         >
           <img src={photo.src} alt={photo.alt} className={image} loading="lazy" />
         </button>

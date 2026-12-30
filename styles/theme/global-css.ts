@@ -105,7 +105,8 @@ export const globalCss = defineGlobalStyles({
       '& .wide': {
         gridColumn: '1 / -1',
       },
-      '& img:nth-last-child(3)': {
+      // the landscape photo that starts each row of three
+      '& img:nth-last-child(3n)': {
         gridColumn: { base: '1 / -1', sm: 'auto' },
       },
     },
@@ -124,6 +125,18 @@ export const globalCss = defineGlobalStyles({
         gridRow: 'span 3',
         h: '100%',
         objectFit: 'cover',
+      },
+    },
+    // two code screenshots, the columns follow their proportions so both get the same height
+    '& .photo-gallery-pair': {
+      display: 'grid',
+      gridTemplateColumns: { base: '1fr', md: '43fr 57fr' },
+      gap: '2',
+      my: '8',
+      '& img': {
+        w: '100%',
+        h: 'auto',
+        borderRadius: 'lg',
       },
     },
     '& a': {
