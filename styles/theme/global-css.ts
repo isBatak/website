@@ -90,8 +90,8 @@ export const globalCss = defineGlobalStyles({
     '& tbody tr': {
       borderTopWidth: '1px',
     },
-    // a single markdown image, outside of the galleries
-    '& p > img': {
+    // videos and single markdown images, outside of the galleries
+    '& video, & p > img': {
       borderRadius: 'lg',
     },
     // an optional full-width `.wide` photo, then one 4:3 and two 3:4 photos;
