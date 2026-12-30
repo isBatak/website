@@ -40,18 +40,23 @@ export const globalCss = defineGlobalStyles({
       mt: '8',
       mb: '4',
     },
+    // Panda 2 beta doesn't resolve bare semantic tokens in global styles, so these use the `{colors.*}` syntax
     '& code': {
-      bg: 'code.bg',
-      p: '2px',
+      bg: '{colors.code.bg}',
+      px: '1.5',
+      py: '0.5',
+      fontSize: '0.875em',
       borderRadius: '3px',
     },
     '& pre': {
       p: '5',
       borderRadius: '5px',
-      bg: 'pre.bg',
+      bg: '{colors.pre.bg}',
       overflow: 'auto',
       '& code': {
         bg: 'none',
+        p: '0',
+        fontSize: 'inherit',
       },
     },
     '& ul': {
@@ -61,6 +66,48 @@ export const globalCss = defineGlobalStyles({
     '& ol': {
       pl: '5',
       listStyleType: 'decimal',
+    },
+    '& .table-scroll': {
+      my: '6',
+      overflowX: 'auto',
+      borderWidth: '1px',
+      borderRadius: 'md',
+    },
+    '& table': {
+      w: '100%',
+      fontSize: 'sm',
+      textAlign: 'left',
+      whiteSpace: 'nowrap',
+      fontVariantNumeric: 'tabular-nums',
+    },
+    '& th, & td': {
+      px: '4',
+      py: '3',
+    },
+    '& th': {
+      fontWeight: 'bold',
+    },
+    '& tbody tr': {
+      borderTopWidth: '1px',
+    },
+    // an optional full-width `.wide` photo, then one 4:3 and two 3:4 photos;
+    // the 16:9:9 columns make the heights in that last row match
+    '& .photo-gallery': {
+      display: 'grid',
+      gridTemplateColumns: { base: '1fr 1fr', sm: '16fr 9fr 9fr' },
+      gap: '2',
+      my: '8',
+      '& img': {
+        w: '100%',
+        h: 'auto',
+        borderRadius: 'lg',
+      },
+      '& .wide': {
+        gridColumn: '1 / -1',
+      },
+      '& img:nth-last-child(3)': {
+        gridColumn: { base: '1 / -1', sm: 'auto' },
+      },
     },
     '& a': {
       textDecoration: 'underline',
