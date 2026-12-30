@@ -1,7 +1,7 @@
 ---
 title: 'A real use-case for useEffect without dependency array'
 excerpt: 'You should never colocate Next.js Link inside actionable components, instead you should wrap it in the parent component.'
-coverImage: '/assets/blog/no-deps-array.png'
+coverImage: '/assets/blog/no-deps-array.webp'
 date: '2021-08-17T18:28:55.468Z'
 author:
   name: Ivica Batinić

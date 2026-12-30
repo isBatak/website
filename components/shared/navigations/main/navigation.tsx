@@ -2,6 +2,7 @@
 
 import { useTheme } from 'next-themes';
 import NextLink from 'next/link';
+import { useSyncExternalStore } from 'react';
 import { IoMoon, IoSunny, IoClose, IoMenu } from 'react-icons/io5';
 import { css } from 'styled-system/css';
 import { Box, Container, Flex, HStack, styled, VStack } from 'styled-system/jsx';
@@ -17,6 +18,10 @@ interface NavItem {
 }
 
 const NAV_ITEMS: Array<NavItem> = [
+  {
+    label: 'Labs',
+    href: 'https://labs.isbatak.dev/',
+  },
   {
     label: 'About',
     href: '/about',
@@ -49,11 +54,21 @@ const DesktopNav = () => {
   );
 };
 
-const MobileNav = () => {
+const MobileNav = ({ onNavigate }: { onNavigate: () => void }) => {
   return (
-    <VStack bg={{ base: 'white', _dark: 'gray.800' }} p="4" display={{ md: 'none' }}>
+    <VStack as="nav" p="2" gap="1" display={{ base: 'flex', md: 'none' }}>
       {NAV_ITEMS.map((navItem) => (
-        <LinkButton key={navItem.label} href={navItem.href ?? '#'} variant="subtle" w="full">
+        <LinkButton
+          key={navItem.label}
+          href={navItem.href ?? '#'}
+          onClick={onNavigate}
+          variant="ghost"
+          size="lg"
+          w="full"
+          px="4"
+          justifyContent="flex-start"
+          fontWeight="bold"
+        >
           {navItem.label}
         </LinkButton>
       ))}
@@ -77,8 +92,21 @@ const ModeToggle = () => {
   );
 };
 
+const subscribeToScroll = (onChange: () => void) => {
+  window.addEventListener('scroll', onChange, { passive: true });
+  return () => window.removeEventListener('scroll', onChange);
+};
+
+const useIsScrolled = () =>
+  useSyncExternalStore(
+    subscribeToScroll,
+    () => window.scrollY > 0,
+    () => false
+  );
+
 export const Navigation = () => {
   const collapsible = useCollapsible();
+  const isScrolled = useIsScrolled();
 
   return (
     <Box
@@ -87,24 +115,19 @@ export const Navigation = () => {
       position="sticky"
       top="0"
       zIndex="sticky"
-      // _light={{ bg: 'whiteAlpha.500' }}
-      // _dark={{ bg: 'blackAlpha.500' }}
+      data-blurred={isScrolled || collapsible.open || undefined}
+      transition="background-color 0.2s, backdrop-filter 0.2s"
+      css={{
+        '&[data-blurred]': {
+          bg: 'bg/80',
+          backdropFilter: 'blur(16px)',
+        },
+      }}
     >
       <Collapsible.RootProvider value={collapsible}>
         <Container py="0" px="0" flex="0">
           <Flex minH="60px" py="2" px="4" align="center">
-            <Flex flex={{ base: '1', md: 'auto' }} ml="-2" display={{ base: 'flex', md: 'none' }}>
-              <Collapsible.Trigger asChild>
-                <IconButton variant="ghost" aria-label="Toggle Navigation">
-                  {collapsible.open ? (
-                    <IoClose className={css({ w: '3', h: '3' })} />
-                  ) : (
-                    <IoMenu className={css({ w: '5', h: '5' })} />
-                  )}
-                </IconButton>
-              </Collapsible.Trigger>
-            </Flex>
-            <Flex flex="1" justify={{ base: 'center', md: 'start' }}>
+            <Flex flex="1" justify="start">
               <styled.a
                 as={NextLink}
                 href="/"
@@ -117,16 +140,30 @@ export const Navigation = () => {
               </styled.a>
             </Flex>
 
-            <HStack flex={{ base: '1', md: '0' }} justify="flex-end" alignItems="center" gap="6">
+            <HStack justify="flex-end" alignItems="center" gap={{ base: '1', md: '6' }}>
               <Flex display={{ base: 'none', md: 'flex' }} ml="10">
                 <DesktopNav />
               </Flex>
               <ModeToggle />
+              <Collapsible.Trigger asChild>
+                <IconButton
+                  variant="ghost"
+                  aria-label="Toggle Navigation"
+                  mr="-2"
+                  display={{ base: 'inline-flex', md: 'none' }}
+                >
+                  {collapsible.open ? (
+                    <IoClose className={css({ w: '5', h: '5' })} />
+                  ) : (
+                    <IoMenu className={css({ w: '5', h: '5' })} />
+                  )}
+                </IconButton>
+              </Collapsible.Trigger>
             </HStack>
           </Flex>
 
           <Collapsible.Content>
-            <MobileNav />
+            <MobileNav onNavigate={() => collapsible.setOpen(false)} />
           </Collapsible.Content>
         </Container>
       </Collapsible.RootProvider>
