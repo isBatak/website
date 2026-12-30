@@ -1,5 +1,7 @@
-import { Box, Flex, Heading, Text } from '@chakra-ui/react';
 import { FC, ReactNode } from 'react';
+import { Box, Flex, styled } from 'styled-system/jsx';
+
+import { Heading } from 'components/ui/heading';
 
 export interface ICompanyCard {
   logo?: ReactNode;
@@ -10,7 +12,7 @@ export interface ICompanyCard {
 }
 
 export const CompanyCard: FC<ICompanyCard> = ({ logo, name, period, position, children }) => (
-  <Flex gap={3} align={{ base: 'stretch', md: 'flex-start' }} direction={{ base: 'column', md: 'row' }}>
+  <Flex gap="3" align={{ base: 'stretch', md: 'flex-start' }} direction={{ base: 'column', md: 'row' }}>
     <Box
       flexBasis={{ base: 'none', md: '120px' }}
       flexShrink="0"
@@ -24,13 +26,13 @@ export const CompanyCard: FC<ICompanyCard> = ({ logo, name, period, position, ch
       <Heading as="h3" size="md">
         {name}
       </Heading>
-      <Text fontSize="sm">{position}</Text>
-      <Text fontSize="sm" mt={2}>
+      <styled.p fontSize="sm">{position}</styled.p>
+      <styled.p fontSize="sm" mt="2">
         {children}
-      </Text>
+      </styled.p>
     </Box>
-    <Text fontSize="xs" whiteSpace="nowrap">
+    <styled.p fontSize="xs" whiteSpace="nowrap">
       {period}
-    </Text>
+    </styled.p>
   </Flex>
 );

@@ -1,5 +1,7 @@
-import { Avatar, Box, chakra, Flex, Heading, Image, Text, useColorModeValue } from '@chakra-ui/react';
+import { Box, Flex, styled } from 'styled-system/jsx';
 
+import { AuthorAvatar } from 'components/author-avatar';
+import { Heading } from 'components/ui/heading';
 import DateFormater from './date-formater';
 import Author from '../types/author';
 
@@ -17,18 +19,18 @@ const PostHeader = ({ title, coverImage, date, author }: Props) => {
 
       <Flex alignItems="center">
         <Flex alignItems="center">
-          <Avatar size="xs" name={author.name} src={author.picture} />
+          <AuthorAvatar name={author.name} src={author.picture} />
 
-          <Text mx={2} fontWeight="bold" color={useColorModeValue('gray.700', 'gray.200')}>
+          <styled.p mx="2" fontWeight="bold" color={{ base: 'gray.700', _dark: 'gray.200' }}>
             {author.name}
-          </Text>
+          </styled.p>
         </Flex>
-        <chakra.span mx={1} fontSize="sm" color={useColorModeValue('gray.600', 'gray.300')}>
+        <styled.span mx="1" fontSize="sm" color={{ base: 'gray.600', _dark: 'gray.300' }}>
           <DateFormater dateString={date} />
-        </chakra.span>
+        </styled.span>
       </Flex>
 
-      <Image title={title} src={coverImage} w="100%" borderRadius="xl" alt={title} mt="5" />
+      <styled.img title={title} src={coverImage} w="100%" borderRadius="xl" alt={title} mt="5" />
     </Box>
   );
 };

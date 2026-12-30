@@ -1,9 +1,10 @@
 import { FC, Fragment, PropsWithChildren, ReactNode } from 'react';
+import { Container, Grid, GridItem, styled } from 'styled-system/jsx';
 
-import { Container, Grid, GridItem, Heading, UnorderedList, Text, ListItem } from '@chakra-ui/react';
+import { Heading } from 'components/ui/heading';
 
 const Title: FC<{ children: ReactNode }> = ({ children }) => (
-  <Heading as="h2" size="sm" textAlign="end">
+  <Heading size="sm" textAlign="end">
     {children}
   </Heading>
 );
@@ -18,9 +19,9 @@ const TitleRow: FC<{ title: string }> = ({ title }) => (
 );
 
 const Label: FC<{ children: ReactNode }> = ({ children }) => (
-  <Text as="p" fontWeight="medium" color="gray.500" textAlign="end">
+  <styled.p fontWeight="medium" color="gray.500" textAlign="end">
     {children}
-  </Text>
+  </styled.p>
 );
 
 const InfoRow: FC<PropsWithChildren<{ label: string }>> = ({ label, children }) => (
@@ -39,10 +40,14 @@ const Spacer: FC = () => (
   </Fragment>
 );
 
+const List = styled('ul', {
+  base: { listStyleType: 'disc', ms: '1em', color: 'gray.500' },
+});
+
 export const AboutContent: FC = () => {
   return (
     <Container maxW="2xl">
-      <Grid templateColumns="max-content 1fr" rowGap="5" columnGap="5">
+      <Grid gridTemplateColumns="max-content 1fr" rowGap="5" columnGap="5">
         <TitleRow title="PERSONAL INFORMATION" />
         <InfoRow label="E-mail">ivicabatinic123@gmail.com</InfoRow>
 
@@ -50,65 +55,61 @@ export const AboutContent: FC = () => {
 
         <TitleRow title="WORK EXPERIENCE" />
         <InfoRow label="Apr 2019 — present">
-          <Text mb="2">Infinum, Lead React Engineer</Text>
-          <UnorderedList color="gray.500">
-            <ListItem>writing clean and maintainable code</ListItem>
-            <ListItem>improving development processes</ListItem>
-            <ListItem>educating and facilitating the improvement of team members&apos; skills</ListItem>
-            <ListItem>refining new features and sprint planning</ListItem>
-            <ListItem>active, two-way discussion with clients to find the best solutions for their products</ListItem>
-            <ListItem>
-              actively participating in all parts of the development process - from feature refinement to testing
-            </ListItem>
-            <ListItem>working with SCRUM methodology</ListItem>
-          </UnorderedList>
+          <styled.p mb="2">Infinum, Lead React Engineer</styled.p>
+          <List>
+            <li>writing clean and maintainable code</li>
+            <li>improving development processes</li>
+            <li>educating and facilitating the improvement of team members&apos; skills</li>
+            <li>refining new features and sprint planning</li>
+            <li>active, two-way discussion with clients to find the best solutions for their products</li>
+            <li>actively participating in all parts of the development process - from feature refinement to testing</li>
+            <li>working with SCRUM methodology</li>
+          </List>
         </InfoRow>
 
         <InfoRow label="Jun 2015  - Apr 2019">
-          <Text mb="2">Infinum, JavaScript Engineer</Text>
+          <styled.p mb="2">Infinum, JavaScript Engineer</styled.p>
         </InfoRow>
 
         <InfoRow label="Projects at Infinum">
-          <Text fontWeight="semibold">Truck Parking Europe</Text>
-          <Text mb="2" fontSize="sm" color="gray.500">
+          <styled.p fontWeight="semibold">Truck Parking Europe</styled.p>
+          <styled.p mb="2" fontSize="sm" color="gray.500">
             Lead React Engineer
-          </Text>
+          </styled.p>
           Truck Parking Europe is the largest free European platform for truck parking facilities. The goal of the
           platform is to connect parking owners, fleet managers, and truck drivers. There, truck drivers and fleet
           managers can find and book a secure parking spot, while parking owners can manage spots and bookings.
-          <Text mb="2" mt="3">
+          <styled.p mb="2" mt="3">
             Responsibilities:
-          </Text>
-          <UnorderedList color="gray.500">
-            <ListItem>built advanced Google Maps integrations with React</ListItem>
-            <ListItem>built custom markers and clustering logic for Google Maps</ListItem>
-            <ListItem>implemented custom theming and component system to support white labeling</ListItem>
-            <ListItem>advanced usage of React patterns (hooks, stale while revalidate)</ListItem>
-          </UnorderedList>
+          </styled.p>
+          <List>
+            <li>built advanced Google Maps integrations with React</li>
+            <li>built custom markers and clustering logic for Google Maps</li>
+            <li>implemented custom theming and component system to support white labeling</li>
+            <li>advanced usage of React patterns (hooks, stale while revalidate)</li>
+          </List>
           <br />
           <br />
-          <Text fontWeight="semibold">Eva web - PoC</Text>
-          <Text mb="2" fontSize="sm" color="gray.500">
+          <styled.p fontWeight="semibold">Eva web - PoC</styled.p>
+          <styled.p mb="2" fontSize="sm" color="gray.500">
             Lead React Engineer
-          </Text>
+          </styled.p>
           Lead engineer on a Proof of Concept project for Online Banking for Raiffeisenbank. RBA is one of the largest
           banks in the region and they wanted to completely reengineer and redesign their online banking experience. The
           PoC was successful and it’s being implemented at the moment.
-          <Text mb="2" mt="3">
+          <styled.p mb="2" mt="3">
             Responsibilities:
-          </Text>
-          <UnorderedList color="gray.500">
-            <ListItem>designed architecture for the web banking app in React</ListItem>
-            <ListItem>
-              built the integration with the existing banking API already used on the mobile native applications
-            </ListItem>
-            <ListItem>developed a design system architecture that can be used across many applications</ListItem>
-            <ListItem>
+          </styled.p>
+          <List>
+            <li>designed architecture for the web banking app in React</li>
+            <li>built the integration with the existing banking API already used on the mobile native applications</li>
+            <li>developed a design system architecture that can be used across many applications</li>
+            <li>
               developed a global store with MobX library to optimally synchronize the application state with React
               components
-            </ListItem>
-            <ListItem>worked with transaction and money transfer API calls</ListItem>
-          </UnorderedList>
+            </li>
+            <li>worked with transaction and money transfer API calls</li>
+          </List>
         </InfoRow>
       </Grid>
     </Container>
