@@ -7,7 +7,7 @@ import { Education } from 'components/features/about/education/Education';
 
 export const metadata: Metadata = {
   title: 'About',
-  description: 'Career and education of Ivica Batinić, Lead React Engineer.',
+  description: 'Career and education of Ivica Batinić, Senior Design System Engineer.',
   alternates: { canonical: '/about' },
 };
 

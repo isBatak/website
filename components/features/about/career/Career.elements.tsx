@@ -22,7 +22,7 @@ export const CompanyCard: FC<ICompanyCard> = ({ logo, name, period, position, ch
     >
       {logo}
     </Box>
-    <Box>
+    <Box flex="1">
       <Heading as="h3" size="md">
         {name}
       </Heading>

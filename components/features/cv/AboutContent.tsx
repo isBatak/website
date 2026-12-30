@@ -58,12 +58,30 @@ export const AboutContent: FC = () => {
         <Spacer />
 
         <TitleRow title="WORK EXPERIENCE" />
-        <InfoRow label="Apr 2019 — present">
+        <InfoRow label="Nov 2025 — present">
+          <styled.p mb="2">TradeLocker, Senior Design System Engineer</styled.p>
+          <List>
+            <li>creating and owning the TradeLocker design system, built with Ark UI and Zag.js</li>
+            <li>creating and owning the developer tooling and quality gates around it</li>
+          </List>
+        </InfoRow>
+
+        <InfoRow label="Aug 2023 — Nov 2025">
+          <styled.p mb="2">MochaLabs (since rebranded to TradeLocker), Senior React Engineer</styled.p>
+          <List>
+            <li>started work on the TradeLocker design system</li>
+          </List>
+        </InfoRow>
+
+        <InfoRow label="Apr 2019 — Aug 2023">
           <styled.p mb="2">Infinum, Lead React Engineer</styled.p>
           <List>
+            <li>leading frontend architecture and engineering on client projects</li>
             <li>writing clean and maintainable code</li>
             <li>improving development processes</li>
             <li>educating and facilitating the improvement of team members&apos; skills</li>
+            <li>leading technical interviews and workshops, and maintaining the frontend handbook</li>
+            <li>writing RFCs with backend developers and reviewing API design against JSON:API</li>
             <li>refining new features and sprint planning</li>
             <li>active, two-way discussion with clients to find the best solutions for their products</li>
             <li>actively participating in all parts of the development process - from feature refinement to testing</li>
@@ -71,7 +89,7 @@ export const AboutContent: FC = () => {
           </List>
         </InfoRow>
 
-        <InfoRow label="Jun 2015  - Apr 2019">
+        <InfoRow label="Jun 2015 — Apr 2019">
           <styled.p mb="2">Infinum, JavaScript Engineer</styled.p>
         </InfoRow>
 

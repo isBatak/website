@@ -37,7 +37,7 @@ export const AboutHeader: FC<IAboutHeaderProps> = () => {
               Ivica Batinić
             </Heading>
             <styled.p color="white" fontWeight="bold" textShadow="0 1px 5px rgba(0,0,0,0.5)">
-              Lead React Engineer
+              Senior Design System Engineer
             </styled.p>
           </Box>
         </Flex>

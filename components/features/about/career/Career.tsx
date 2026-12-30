@@ -1,6 +1,8 @@
 import { CompanyCard } from 'components/features/about/career/Career.elements';
 import { GeneralSecurity } from 'components/shared/svg/GeneralSecurity';
 import { Infinum } from 'components/shared/svg/Infinum';
+import { MochaLabs } from 'components/shared/svg/MochaLabs';
+import { TradeLocker } from 'components/shared/svg/TradeLocker';
 import { Videa } from 'components/shared/svg/Videa';
 import { Heading } from 'components/ui/heading';
 import { FC } from 'react';
@@ -20,15 +22,33 @@ export const Career: FC<ICareerProps> = (props) => {
 
       <VStack mt="5" gap="3" alignItems="stretch" css={{ '& > * + *': { pt: '3', borderTopWidth: '1px' } }}>
         <CompanyCard
+          logo={<TradeLocker className={logo} />}
+          name="TradeLocker"
+          position="Senior Design System Engineer"
+          period="Nov 2025 - present"
+        >
+          Creating and owning the TradeLocker design system, built with Ark UI and Zag.js, along with the developer
+          tooling and quality gates around it.
+        </CompanyCard>
+        <CompanyCard
+          logo={<MochaLabs className={logo} />}
+          name="MochaLabs"
+          position="Senior React Engineer"
+          period="Aug 2023 - Nov 2025"
+        >
+          Joined as a Senior React Engineer and started work on the TradeLocker design system. The company has since
+          rebranded from MochaLabs to TradeLocker.
+        </CompanyCard>
+        <CompanyCard
           logo={<Infinum className={logo} preserveAspectRatio="xMaxYMid slice" />}
           name="Infinum"
           position="Lead React Engineer"
-          period="Jun 2015 - present"
+          period="Jun 2015 - Aug 2023"
         >
-          Writing clean and maintainable code improving development processes educating and facilitating the improvement
-          of team members’ skills refining new features and sprint planning active, two-way discussion with clients to
-          find the best solutions for their products actively participating in all parts of the development process -
-          from feature refinement to testing working with SCRUM methodology
+          Led frontend architecture and engineering on client projects, including Underline, Loop Community, Truck
+          Parking Europe, GO p.l.c. and Museum of Broken Relationships. Mentored engineers, led technical interviews and
+          workshops, and maintained the frontend handbook. Wrote RFCs with backend developers and reviewed API design
+          against JSON:API. Worked in Scrum across the full lifecycle, from refinement to testing.
         </CompanyCard>
         <CompanyCard
           logo={<Videa className={logo} />}
