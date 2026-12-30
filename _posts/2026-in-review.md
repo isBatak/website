@@ -144,7 +144,7 @@ It was a good year for live music too.
 
 ![Selfie by the big INmusic letters in Zagreb](/assets/blog/2026-in-review/Zagreb-Inmusic.webp)
 
-**System of a Down, Milan, 6 July.** They played I-Days. We got there early with VIP passes, had burgers in front of the stage, and stayed for the show.
+**System of a Down, Milan, 6 July.** This was the best concert I've ever been to. They played I-Days, and we had VIP passes, so we got there early and sat on the grass eating burgers right in front of the empty stage. By sunset the same spot was packed, with hands and phones in the air everywhere. Then the screens lit up, Serj was singing right there in front of us, and the whole crowd went crazy. I'd do it all again tomorrow.
 
 <div class="photo-gallery-tall">
 <img src="/assets/blog/2026-in-review/Milano-system-of-a-down-4.webp" alt="System of a Down on stage in Milan in front of bright orange and blue screens" width="1080" height="1920" loading="lazy">
