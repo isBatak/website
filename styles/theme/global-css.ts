@@ -90,6 +90,10 @@ export const globalCss = defineGlobalStyles({
     '& tbody tr': {
       borderTopWidth: '1px',
     },
+    // a single markdown image, outside of the galleries
+    '& p > img': {
+      borderRadius: 'lg',
+    },
     // an optional full-width `.wide` photo, then one 4:3 and two 3:4 photos;
     // the 16:9:9 columns make the heights in that last row match
     '& .photo-gallery': {
