@@ -21,7 +21,7 @@ export default function BlogPage() {
           alignItems="stretch"
           gap="8"
           py="5"
-          css={{ '& > * + *': { pt: '8', borderTopWidth: '1px', borderColor: 'gray.200' } }}
+          css={{ '& > * + *': { pt: '8', borderTopWidth: '1px' } }}
         >
           {allPosts.map((post) => (
             <PostPreview
