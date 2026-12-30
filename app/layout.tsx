@@ -12,7 +12,7 @@ import { Providers } from './providers';
 import '../styles/index.css';
 import '../styles/prism.css';
 
-const inter = Inter({ subsets: ['latin'], display: 'optional', variable: '--font-inter' });
+const inter = Inter({ subsets: ['latin'], display: 'swap', variable: '--font-inter' });
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
