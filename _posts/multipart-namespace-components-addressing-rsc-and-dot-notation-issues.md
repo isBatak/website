@@ -1,7 +1,7 @@
 ---
 title: 'Multipart Namespace Components: Addressing RSC and Dot Notation Issues'
 excerpt: 'In React development, organising components well is crucial for maintainability and performance. One approach is using namespaced components, also known as dot notation, where related parts are grouped together.'
-coverImage: '/assets/blog/multipart-namespace-components-addressing-rsc-and-dot-notation-issues/cover.jpg'
+coverImage: '/assets/blog/multipart-namespace-components-addressing-rsc-and-dot-notation-issues/cover.webp'
 date: '2024-08-17T05:35:07.322Z'
 author:
   name: Ivica Batinić
@@ -186,9 +186,9 @@ Switching to this modern approach for namespaced components makes your React cod
 
 After further investigation and prototyping with the help of my colleague [@BulicJakov](https://x.com/bulicjakov), it turns out that bundlers aren't as smart as I initially thought. Unfortunately, it seems that Webpack, as used in Next.js, cannot tree-shake components when using dot notation (namespace) syntax. This is quite disappointing, given my expectations for more efficient bundling.
 
-![page](/assets/blog/multipart-namespace-components-addressing-rsc-and-dot-notation-issues/page.png)
+![page](/assets/blog/multipart-namespace-components-addressing-rsc-and-dot-notation-issues/page.webp)
 
-![bundle](/assets/blog/multipart-namespace-components-addressing-rsc-and-dot-notation-issues/bundle.png)
+![bundle](/assets/blog/multipart-namespace-components-addressing-rsc-and-dot-notation-issues/bundle.webp)
 
 Demo app repository: [dot-notation-issues](https://github.com/isBatak/dot-notation-issues/tree/main)
 

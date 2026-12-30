@@ -50,7 +50,7 @@ I also turned this work into a talk, ["WebMCP: Hands for the brain in the jar"](
 
 Here's a demo of the agent tools in action. I ask the agent to fulfil an order and leave a note, and it does both through the components on the page:
 
-<video controls muted playsinline preload="none" width="1480" height="908" style="width: 100%; height: auto" poster="/assets/blog/2026-in-review/zagjs-agent-demo-poster.jpg" src="/assets/blog/2026-in-review/zagjs-agent-demo.mp4" aria-label="Demo: an AI agent fulfils an order and adds a note using the Zag agent tools"></video>
+<video controls muted playsinline preload="none" width="1480" height="908" style="width: 100%; height: auto" poster="/assets/blog/2026-in-review/zagjs-agent-demo-poster.webp" src="/assets/blog/2026-in-review/zagjs-agent-demo.mp4" aria-label="Demo: an AI agent fulfils an order and adds a note using the Zag agent tools"></video>
 
 ### Evals for a design system
 
@@ -76,7 +76,7 @@ My experiments finally have a proper home: [labs.isbatak.dev](https://labs.isbat
 
 - **[Caliper](https://labs.isbatak.dev/tools/caliper)** is a library I made to help me build examples and animated videos. It draws dimension lines, hatching and outlines over a live component.
 
-<video controls muted playsinline preload="none" width="1480" height="832" style="width: 100%; height: auto" poster="/assets/blog/2026-in-review/caliper-demo-poster.jpg" src="/assets/blog/2026-in-review/caliper-demo.mp4" aria-label="Demo: Caliper measures the padding of a button with an icon, comparing equal and optical spacing"></video>
+<video controls muted playsinline preload="none" width="1480" height="832" style="width: 100%; height: auto" poster="/assets/blog/2026-in-review/caliper-demo-poster.webp" src="/assets/blog/2026-in-review/caliper-demo.mp4" aria-label="Demo: Caliper measures the padding of a button with an icon, comparing equal and optical spacing"></video>
 
 - **[Sourcery](https://labs.isbatak.dev/tools/sourcery)** is a dev tool I built for when AI writes a pile of React code and I don't know where the source is. Hold a hotkey, click anything on the page, and the line of JSX that rendered it opens in your editor. I also [wrote about it on LinkedIn](https://www.linkedin.com/posts/ivicabatinic_i-built-myself-a-tool-that-helps-me-when-activity-7518392073134391296-r9Vr).
 
@@ -96,7 +96,7 @@ My experiments finally have a proper home: [labs.isbatak.dev](https://labs.isbat
 
 **[irispoljan.com](https://irispoljan.com)** is the website of my girlfriend Iris, who is an artist. I moved it off Wix to a custom build with TinaCMS, hosted on Vercel.
 
-![The irispoljan.com home page](/assets/blog/2026-in-review/irispoljan.jpg)
+![The irispoljan.com home page](/assets/blog/2026-in-review/irispoljan.webp)
 
 **Ripify** is a native iPhone app for streaming my own ripped CDs from Google Drive. I decided to go all Swift instead of React Native. It's still in progress, but I shared [an early look on LinkedIn](https://www.linkedin.com/posts/ivicabatinic_claude-mi-je-slozio-privatni-spotify-like-activity-7514291262686932993-Ia7j) (in Croatian): Claude put it together in a few hours of prompting.
 
@@ -105,8 +105,8 @@ My experiments finally have a proper home: [labs.isbatak.dev](https://labs.isbat
 In Amsterdam I went to a React conference and met people whose work I've followed online: [TkDodo](https://x.com/TkDodo), [Tim Neutkens](https://x.com/timneutkens), [Mark Erikson](https://x.com/acemarke), [Wes Bos](https://x.com/wesbos) and [Scott Tolinski](https://x.com/stolinski). I also got to talk with the MUI / Base UI team, who work on many of the same problems we do in Zag and Ark.
 
 <photo-cards>
-<img src="/assets/blog/2026-in-review/amsterdam-tkdodo.jpg" alt="With TkDodo at the conference in Amsterdam">
-<img src="/assets/blog/2026-in-review/amsterdam-scott-tolinski-wes-bos.JPG" alt="With Scott Tolinski and Wes Bos at the conference in Amsterdam">
+<img src="/assets/blog/2026-in-review/amsterdam-tkdodo.webp" alt="With TkDodo at the conference in Amsterdam">
+<img src="/assets/blog/2026-in-review/amsterdam-scott-tolinski-wes-bos.webp" alt="With Scott Tolinski and Wes Bos at the conference in Amsterdam">
 </photo-cards>
 
 ## Concerts and travels
@@ -114,21 +114,21 @@ In Amsterdam I went to a React conference and met people whose work I've followe
 **Japan, April.** I visited Japan for three weeks and really enjoyed getting to know a new culture.
 
 <div class="photo-gallery">
-<img src="/assets/blog/2026-in-review/japan-shinjuku.jpg" alt="Neon signs and crowds in Shinjuku, Tokyo, at night" width="1600" height="1200" loading="lazy">
-<img src="/assets/blog/2026-in-review/japan-fushimi-inari.jpg" alt="Standing under the orange torii gates at Fushimi Inari in Kyoto" width="1200" height="1600" loading="lazy">
-<img src="/assets/blog/2026-in-review/japan-kyoto.jpg" alt="Selfie with coffee on a Kyoto street with the Yasaka pagoda behind us" width="1200" height="1600" loading="lazy">
-<img src="/assets/blog/2026-in-review/japan-nara.jpg" alt="Deer grazing on a hillside in Nara" width="1600" height="1200" loading="lazy">
-<img src="/assets/blog/2026-in-review/japan-osaka-castle.jpg" alt="Osaka Castle" width="1200" height="1600" loading="lazy">
-<img src="/assets/blog/2026-in-review/japan-sumo.jpg" alt="Sumo wrestlers in the ring at a show in Tokyo" width="1200" height="1600" loading="lazy">
+<img src="/assets/blog/2026-in-review/japan-shinjuku.webp" alt="Neon signs and crowds in Shinjuku, Tokyo, at night" width="1600" height="1200" loading="lazy">
+<img src="/assets/blog/2026-in-review/japan-fushimi-inari.webp" alt="Standing under the orange torii gates at Fushimi Inari in Kyoto" width="1200" height="1600" loading="lazy">
+<img src="/assets/blog/2026-in-review/japan-kyoto.webp" alt="Selfie with coffee on a Kyoto street with the Yasaka pagoda behind us" width="1200" height="1600" loading="lazy">
+<img src="/assets/blog/2026-in-review/japan-nara.webp" alt="Deer grazing on a hillside in Nara" width="1600" height="1200" loading="lazy">
+<img src="/assets/blog/2026-in-review/japan-osaka-castle.webp" alt="Osaka Castle" width="1200" height="1600" loading="lazy">
+<img src="/assets/blog/2026-in-review/japan-sumo.webp" alt="Sumo wrestlers in the ring at a show in Tokyo" width="1200" height="1600" loading="lazy">
 </div>
 
 I also worked remotely from abroad for the first time, from Barreiro, just across the river from Lisbon.
 
 <div class="photo-gallery">
-<img class="wide" src="/assets/blog/2026-in-review/barreiro.jpg" alt="View over a tiled roof and shade sails to fields and trees in Barreiro" width="1600" height="900" loading="lazy">
-<img src="/assets/blog/2026-in-review/lisbon-1.jpg" alt="Selfie by the yellow Lisboa sign in Lisbon" width="1600" height="1200" loading="lazy">
-<img src="/assets/blog/2026-in-review/lisbon-2.jpg" alt="Yellow tram 28 in front of Lisbon Cathedral" width="1200" height="1600" loading="lazy">
-<img src="/assets/blog/2026-in-review/lisbon-3.jpg" alt="Ink drawing of me working on a laptop" width="1200" height="1600" loading="lazy">
+<img class="wide" src="/assets/blog/2026-in-review/barreiro.webp" alt="View over a tiled roof and shade sails to fields and trees in Barreiro" width="1600" height="900" loading="lazy">
+<img src="/assets/blog/2026-in-review/lisbon-1.webp" alt="Selfie by the yellow Lisboa sign in Lisbon" width="1600" height="1200" loading="lazy">
+<img src="/assets/blog/2026-in-review/lisbon-2.webp" alt="Yellow tram 28 in front of Lisbon Cathedral" width="1200" height="1600" loading="lazy">
+<img src="/assets/blog/2026-in-review/lisbon-3.webp" alt="Ink drawing of me working on a laptop" width="1200" height="1600" loading="lazy">
 </div>
 
 It was a good year for live music too.
@@ -136,21 +136,21 @@ It was a good year for live music too.
 **Linkin Park, Hamburg, 3 June.** They played the Volksparkstadion. The day before, we were riding scooters around the city and found their logo painted on the pavement.
 
 <photo-cards>
-<img src="/assets/blog/2026-in-review/Hamburg-linkin-park-1.jpg" alt="Posing with scooters next to a pink Linkin Park logo on a Hamburg pavement">
-<img src="/assets/blog/2026-in-review/Hamburg-linkin-park-2.jpg" alt="With friends at the Linkin Park concert in Hamburg">
+<img src="/assets/blog/2026-in-review/Hamburg-linkin-park-1.webp" alt="Posing with scooters next to a pink Linkin Park logo on a Hamburg pavement">
+<img src="/assets/blog/2026-in-review/Hamburg-linkin-park-2.webp" alt="With friends at the Linkin Park concert in Hamburg">
 </photo-cards>
 
 **INmusic, Zagreb, 23 June.** The festival has been running in my hometown since 2006, but this was my first time there, and I was amazed by how professional it was. It's in a beautiful spot on Jarun lake, in the shade of the trees. The organization was really good, no lines for food and drinks, and you can just pay by card, with no stupid rip-off top-up bracelets. The bands were good too, like Gorillaz and Jack White. A really great experience.
 
-![Selfie by the big INmusic letters in Zagreb](/assets/blog/2026-in-review/Zagreb-Inmusic.jpg)
+![Selfie by the big INmusic letters in Zagreb](/assets/blog/2026-in-review/Zagreb-Inmusic.webp)
 
 **System of a Down, Milan, 6 July.** They played I-Days. We got there early with VIP passes, had burgers in front of the stage, and stayed for the show.
 
 <div class="photo-gallery-tall">
-<img src="/assets/blog/2026-in-review/Milano-system-of-a-down-4.jpg" alt="System of a Down on stage in Milan in front of bright orange and blue screens" width="1080" height="1920" loading="lazy">
-<img src="/assets/blog/2026-in-review/Milano-system-of-a-down-1.jpg" alt="Showing our System of a Down VIP passes" width="1600" height="1200" loading="lazy">
-<img src="/assets/blog/2026-in-review/Milano-system-of-a-down-2.jpg" alt="Eating burgers in front of the stage" width="1600" height="1200" loading="lazy">
-<img src="/assets/blog/2026-in-review/Milano-system-of-a-down-3.jpg" alt="Selfie in the crowd during the show" width="1600" height="1200" loading="lazy">
+<img src="/assets/blog/2026-in-review/Milano-system-of-a-down-4.webp" alt="System of a Down on stage in Milan in front of bright orange and blue screens" width="1080" height="1920" loading="lazy">
+<img src="/assets/blog/2026-in-review/Milano-system-of-a-down-1.webp" alt="Showing our System of a Down VIP passes" width="1600" height="1200" loading="lazy">
+<img src="/assets/blog/2026-in-review/Milano-system-of-a-down-2.webp" alt="Eating burgers in front of the stage" width="1600" height="1200" loading="lazy">
+<img src="/assets/blog/2026-in-review/Milano-system-of-a-down-3.webp" alt="Selfie in the crowd during the show" width="1600" height="1200" loading="lazy">
 </div>
 
 ## What's next

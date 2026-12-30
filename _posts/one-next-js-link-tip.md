@@ -1,7 +1,7 @@
 ---
 title: 'One Next.js Link tip ✨'
 excerpt: 'You should never colocate Next.js Link inside actionable components, instead you should wrap it in the parent component.'
-coverImage: '/assets/blog/dynamic-routing/links.jpeg'
+coverImage: '/assets/blog/dynamic-routing/links.webp'
 date: '2021-07-01T05:35:07.322Z'
 author:
   name: Ivica Batinić
