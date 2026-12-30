@@ -2,6 +2,7 @@
 
 import { useTheme } from 'next-themes';
 import NextLink from 'next/link';
+import { useSyncExternalStore } from 'react';
 import { IoMoon, IoSunny, IoClose, IoMenu } from 'react-icons/io5';
 import { css } from 'styled-system/css';
 import { Box, Container, Flex, HStack, styled, VStack } from 'styled-system/jsx';
@@ -55,7 +56,7 @@ const DesktopNav = () => {
 
 const MobileNav = ({ onNavigate }: { onNavigate: () => void }) => {
   return (
-    <VStack as="nav" bg={{ base: 'white', _dark: 'gray.900' }} p="2" gap="1" display={{ base: 'flex', md: 'none' }}>
+    <VStack as="nav" p="2" gap="1" display={{ base: 'flex', md: 'none' }}>
       {NAV_ITEMS.map((navItem) => (
         <LinkButton
           key={navItem.label}
@@ -91,8 +92,21 @@ const ModeToggle = () => {
   );
 };
 
+const subscribeToScroll = (onChange: () => void) => {
+  window.addEventListener('scroll', onChange, { passive: true });
+  return () => window.removeEventListener('scroll', onChange);
+};
+
+const useIsScrolled = () =>
+  useSyncExternalStore(
+    subscribeToScroll,
+    () => window.scrollY > 0,
+    () => false
+  );
+
 export const Navigation = () => {
   const collapsible = useCollapsible();
+  const isScrolled = useIsScrolled();
 
   return (
     <Box
@@ -101,8 +115,14 @@ export const Navigation = () => {
       position="sticky"
       top="0"
       zIndex="sticky"
-      // _light={{ bg: 'whiteAlpha.500' }}
-      // _dark={{ bg: 'blackAlpha.500' }}
+      data-blurred={isScrolled || collapsible.open || undefined}
+      transition="background-color 0.2s, backdrop-filter 0.2s"
+      css={{
+        '&[data-blurred]': {
+          bg: 'bg/80',
+          backdropFilter: 'blur(16px)',
+        },
+      }}
     >
       <Collapsible.RootProvider value={collapsible}>
         <Container py="0" px="0" flex="0">
